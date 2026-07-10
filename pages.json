@@ -1,0 +1,209 @@
+{
+  "pages": [
+    {
+      "path": "pages/login/login",
+      "style": {
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/ManualWarehouse/business_2/index",
+      "style": {
+        "navigationBarTitleText": "生产退库上架",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/ManualWarehouse/business_2/list",
+      "style": {
+        "navigationBarTitleText": "生产退库上架",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/ManualWarehouse/business_4/index",
+      "style": {
+        "navigationBarTitleText": "原料手动上架",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/ManualWarehouse/business_4/detail",
+      "style": {
+        "navigationBarTitleText": "原料手动上架",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/ManualWarehouse/business_9/index",
+      "style": {
+        "navigationBarTitleText": "退货下架",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/ManualWarehouse/business_9/list",
+      "style": {
+        "navigationBarTitleText": "退货下架",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/SelectionWarehouse/business1/index",
+      "style": {
+        "navigationBarTitleText": "人工配板",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/SelectionWarehouse/business1/detail",
+      "style": {
+        "navigationBarTitleText": "人工配板",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/SelectionWarehouse/business2/index",
+      "style": {
+        "navigationBarTitleText": "自动配板映射上架缓存库",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/TakeStock/index",
+      "style": {
+        "navigationBarTitleText": "货架盘点",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/TakeStock/detail",
+      "style": {
+        "navigationBarTitleText": "货架盘点",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/CacheRepository/business1/index",
+      "style": {
+        "navigationBarTitleText": "待开料下架",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/ManualWarehouse/business_7/index",
+      "style": {
+        "navigationBarTitleText": "线边库补料",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/LineSideWarehouse/business1/index",
+      "style": {
+        "navigationBarTitleText": "原料采购入库",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/LineSideWarehouse/business1/list",
+      "style": {
+        "navigationBarTitleText": "原料采购入库",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/LineSideWarehouse/business2/index",
+      "style": {
+        "navigationBarTitleText": "原料手动入库",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/LineSideWarehouse/business2/detail",
+      "style": {
+        "navigationBarTitleText": "原料手动入库"
+      }
+    },
+    {
+      "path": "pages/LineSideWarehouse/business3/index",
+      "style": {
+        "navigationBarTitleText": "垫板入库"
+      }
+    },
+    {
+      "path": "pages/LineSideWarehouse/business6/index",
+      "style": {
+        "navigationBarTitleText": "垫板出库",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/LineSideWarehouse/business5/index",
+      "style": {
+        "navigationBarTitleText": "原料手动出库",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/ManualWarehouse/business_8/index",
+      "style": {
+        "navigationBarTitleText": "调拨",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/ManualWarehouse/business_8/detail",
+      "style": {
+        "navigationBarTitleText": "调拨",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/LineSideWarehouse/business4/index",
+      "style": {
+        "navigationBarTitleText": "呆滞料出库",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/stockInquiry/stockInquiry",
+      "style": {
+        "navigationBarTitleText": "库存查询",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/ManualWarehouse/business_1/index",
+      "style": {
+        "navigationBarTitleText": "原料采购上架",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/ManualWarehouse/business_1/list",
+      "style": {
+        "navigationBarTitleText": "原料采购上架",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/SelectionWarehouse/locationReLocation/index",
+      "style": {
+        "navigationBarTitleText": "货位转移"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "顾家家居",
+    "navigationBarBackgroundColor": "#00492D",
+    "backgroundColor": "#00492D"
+  },
+  "uniIdRouter": {}
+}
